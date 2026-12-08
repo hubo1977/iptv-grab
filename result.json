@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08 01:40:26",
+  "generated_at": "2026-12-08 17:57:18",
   "sites": [
     {
       "name": "中国蓝TV（浙江）",
@@ -8,9 +8,7 @@
           "url": "https://www.cztv.com/liveTV",
           "title": "直播-电视--新蓝网",
           "hits": [
-            "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694033-99268b0d1e0446869ef0d32fc1eee5f8-0-e38746074ecd53359797cbec9d9d76b6",
-            "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694043-99268b0d1e0446869ef0d32fc1eee5f8-0-5198ace38dcf6608e29cd03fb2969f57",
-            "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694051-99268b0d1e0446869ef0d32fc1eee5f8-0-bb08fa7478b0dda09c7ae0d56977900f"
+            "https://zwebl04.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796752645-ff3a4f7bd5d0470f867a46c8ef1588b8-0-a933bc58f9c530abcb8d10eec21121cb"
           ]
         },
         {
@@ -27,24 +25,10 @@
       "streams": [
         {
           "site": "中国蓝TV（浙江）",
-          "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694033-99268b0d1e0446869ef0d32fc1eee5f8-0-e38746074ecd53359797cbec9d9d76b6",
+          "url": "https://zwebl04.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796752645-ff3a4f7bd5d0470f867a46c8ef1588b8-0-a933bc58f9c530abcb8d10eec21121cb",
           "referer": "https://www.cztv.com/",
           "ok": true,
-          "info": "TS 2685 KB"
-        },
-        {
-          "site": "中国蓝TV（浙江）",
-          "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694043-99268b0d1e0446869ef0d32fc1eee5f8-0-5198ace38dcf6608e29cd03fb2969f57",
-          "referer": "https://www.cztv.com/",
-          "ok": true,
-          "info": "TS 2685 KB"
-        },
-        {
-          "site": "中国蓝TV（浙江）",
-          "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694051-99268b0d1e0446869ef0d32fc1eee5f8-0-bb08fa7478b0dda09c7ae0d56977900f",
-          "referer": "https://www.cztv.com/",
-          "ok": true,
-          "info": "TS 2685 KB"
+          "info": "TS 303 KB"
         }
       ]
     }
@@ -52,47 +36,19 @@
   "verified": [
     {
       "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694033-99268b0d1e0446869ef0d32fc1eee5f8-0-e38746074ecd53359797cbec9d9d76b6",
+      "url": "https://zwebl04.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796752645-ff3a4f7bd5d0470f867a46c8ef1588b8-0-a933bc58f9c530abcb8d10eec21121cb",
       "referer": "https://www.cztv.com/",
       "ok": true,
-      "info": "TS 2685 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694043-99268b0d1e0446869ef0d32fc1eee5f8-0-5198ace38dcf6608e29cd03fb2969f57",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 2685 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694051-99268b0d1e0446869ef0d32fc1eee5f8-0-bb08fa7478b0dda09c7ae0d56977900f",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 2685 KB"
+      "info": "TS 303 KB"
     }
   ],
   "candidates": [
     {
       "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694033-99268b0d1e0446869ef0d32fc1eee5f8-0-e38746074ecd53359797cbec9d9d76b6",
+      "url": "https://zwebl04.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796752645-ff3a4f7bd5d0470f867a46c8ef1588b8-0-a933bc58f9c530abcb8d10eec21121cb",
       "referer": "https://www.cztv.com/",
       "ok": true,
-      "info": "TS 2685 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694043-99268b0d1e0446869ef0d32fc1eee5f8-0-5198ace38dcf6608e29cd03fb2969f57",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 2685 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796694051-99268b0d1e0446869ef0d32fc1eee5f8-0-bb08fa7478b0dda09c7ae0d56977900f",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 2685 KB"
+      "info": "TS 303 KB"
     }
   ]
 }
