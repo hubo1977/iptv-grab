@@ -1,13 +1,15 @@
 {
-  "generated_at": "2026-12-09 03:34:52",
+  "generated_at": "2026-12-09 20:21:25",
   "sites": [
     {
       "name": "中国蓝TV（浙江）",
       "pages": [
         {
           "url": "https://www.cztv.com/liveTV",
-          "title": "新蓝网",
-          "hits": []
+          "title": "直播-电视--新蓝网",
+          "hits": [
+            "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796847692-b6349854c1994fb49c8595041b266780-0-563b535ef3df838610cd712b55c5732f"
+          ]
         },
         {
           "url": "https://www.cztv.com/liveTV/1",
@@ -20,9 +22,33 @@
           "hits": []
         }
       ],
-      "streams": []
+      "streams": [
+        {
+          "site": "中国蓝TV（浙江）",
+          "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796847692-b6349854c1994fb49c8595041b266780-0-563b535ef3df838610cd712b55c5732f",
+          "referer": "https://www.cztv.com/",
+          "ok": true,
+          "info": "TS 2446 KB"
+        }
+      ]
     }
   ],
-  "verified": [],
-  "candidates": []
+  "verified": [
+    {
+      "site": "中国蓝TV（浙江）",
+      "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796847692-b6349854c1994fb49c8595041b266780-0-563b535ef3df838610cd712b55c5732f",
+      "referer": "https://www.cztv.com/",
+      "ok": true,
+      "info": "TS 2446 KB"
+    }
+  ],
+  "candidates": [
+    {
+      "site": "中国蓝TV（浙江）",
+      "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1796847692-b6349854c1994fb49c8595041b266780-0-563b535ef3df838610cd712b55c5732f",
+      "referer": "https://www.cztv.com/",
+      "ok": true,
+      "info": "TS 2446 KB"
+    }
+  ]
 }
