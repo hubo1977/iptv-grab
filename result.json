@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 04:47:13",
+  "generated_at": "2026-12-18 12:20:04",
   "sites": [
     {
       "name": "中国蓝TV（浙江）",
@@ -8,9 +8,7 @@
           "url": "https://www.cztv.com/liveTV",
           "title": "直播-电视--新蓝网",
           "hits": [
-            "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569240-d1ae67448fbd4402a1cd7b7eef0c3116-0-f65e0eb5b5c744b7af8480d3f49c412c",
-            "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569250-d1ae67448fbd4402a1cd7b7eef0c3116-0-9edc0bb369390736d9be4a12606337a3",
-            "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569258-d1ae67448fbd4402a1cd7b7eef0c3116-0-e0b0188c38e8c464bbdebe631a29bb95"
+            "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797596410-a264127109ad483388b04dcc4bcb83d0-0-d4eb1b4b01b9cc259ae53e2a53e1e0bd"
           ]
         },
         {
@@ -27,72 +25,22 @@
       "streams": [
         {
           "site": "中国蓝TV（浙江）",
-          "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569240-d1ae67448fbd4402a1cd7b7eef0c3116-0-f65e0eb5b5c744b7af8480d3f49c412c",
+          "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797596410-a264127109ad483388b04dcc4bcb83d0-0-d4eb1b4b01b9cc259ae53e2a53e1e0bd",
           "referer": "https://www.cztv.com/",
-          "ok": true,
-          "info": "TS 1552 KB"
-        },
-        {
-          "site": "中国蓝TV（浙江）",
-          "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569250-d1ae67448fbd4402a1cd7b7eef0c3116-0-9edc0bb369390736d9be4a12606337a3",
-          "referer": "https://www.cztv.com/",
-          "ok": true,
-          "info": "TS 1552 KB"
-        },
-        {
-          "site": "中国蓝TV（浙江）",
-          "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569258-d1ae67448fbd4402a1cd7b7eef0c3116-0-e0b0188c38e8c464bbdebe631a29bb95",
-          "referer": "https://www.cztv.com/",
-          "ok": true,
-          "info": "TS 1552 KB"
+          "ok": false,
+          "info": "请求失败 ReadTimeout"
         }
       ]
     }
   ],
-  "verified": [
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569240-d1ae67448fbd4402a1cd7b7eef0c3116-0-f65e0eb5b5c744b7af8480d3f49c412c",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 1552 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569250-d1ae67448fbd4402a1cd7b7eef0c3116-0-9edc0bb369390736d9be4a12606337a3",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 1552 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569258-d1ae67448fbd4402a1cd7b7eef0c3116-0-e0b0188c38e8c464bbdebe631a29bb95",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 1552 KB"
-    }
-  ],
+  "verified": [],
   "candidates": [
     {
       "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569240-d1ae67448fbd4402a1cd7b7eef0c3116-0-f65e0eb5b5c744b7af8480d3f49c412c",
+      "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797596410-a264127109ad483388b04dcc4bcb83d0-0-d4eb1b4b01b9cc259ae53e2a53e1e0bd",
       "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 1552 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569250-d1ae67448fbd4402a1cd7b7eef0c3116-0-9edc0bb369390736d9be4a12606337a3",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 1552 KB"
-    },
-    {
-      "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl06.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797569258-d1ae67448fbd4402a1cd7b7eef0c3116-0-e0b0188c38e8c464bbdebe631a29bb95",
-      "referer": "https://www.cztv.com/",
-      "ok": true,
-      "info": "TS 1552 KB"
+      "ok": false,
+      "info": "请求失败 ReadTimeout"
     }
   ]
 }
