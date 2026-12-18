@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18 12:20:04",
+  "generated_at": "2026-12-18 21:45:34",
   "sites": [
     {
       "name": "中国蓝TV（浙江）",
@@ -8,7 +8,7 @@
           "url": "https://www.cztv.com/liveTV",
           "title": "直播-电视--新蓝网",
           "hits": [
-            "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797596410-a264127109ad483388b04dcc4bcb83d0-0-d4eb1b4b01b9cc259ae53e2a53e1e0bd"
+            "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797630339-b5ac86de5c94418b8bb998ec5683acf8-0-7ad5726b21e18069eb31d7e2b1639595"
           ]
         },
         {
@@ -25,22 +25,30 @@
       "streams": [
         {
           "site": "中国蓝TV（浙江）",
-          "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797596410-a264127109ad483388b04dcc4bcb83d0-0-d4eb1b4b01b9cc259ae53e2a53e1e0bd",
+          "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797630339-b5ac86de5c94418b8bb998ec5683acf8-0-7ad5726b21e18069eb31d7e2b1639595",
           "referer": "https://www.cztv.com/",
-          "ok": false,
-          "info": "请求失败 ReadTimeout"
+          "ok": true,
+          "info": "TS 1699 KB"
         }
       ]
     }
   ],
-  "verified": [],
+  "verified": [
+    {
+      "site": "中国蓝TV（浙江）",
+      "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797630339-b5ac86de5c94418b8bb998ec5683acf8-0-7ad5726b21e18069eb31d7e2b1639595",
+      "referer": "https://www.cztv.com/",
+      "ok": true,
+      "info": "TS 1699 KB"
+    }
+  ],
   "candidates": [
     {
       "site": "中国蓝TV（浙江）",
-      "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797596410-a264127109ad483388b04dcc4bcb83d0-0-d4eb1b4b01b9cc259ae53e2a53e1e0bd",
+      "url": "https://zwebl02.cztv.com/live/channel01720Pnew.m3u8?auth_key=1797630339-b5ac86de5c94418b8bb998ec5683acf8-0-7ad5726b21e18069eb31d7e2b1639595",
       "referer": "https://www.cztv.com/",
-      "ok": false,
-      "info": "请求失败 ReadTimeout"
+      "ok": true,
+      "info": "TS 1699 KB"
     }
   ]
 }
