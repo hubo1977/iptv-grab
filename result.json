@@ -1,13 +1,16 @@
 {
-  "generated_at": "2026-12-31 14:10:06",
+  "generated_at": "2026-12-31 23:19:30",
   "sites": [
     {
       "name": "中国蓝TV（浙江）",
       "pages": [
         {
           "url": "https://www.cztv.com/liveTV",
-          "title": "新蓝网",
-          "hits": []
+          "title": "直播-电视--新蓝网",
+          "hits": [
+            "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798759176-fcd2e43eb3f74c7ca910c807c0ab7512-0-5d177a397f34cd3c0809d907d5ccece5",
+            "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798759195-fcd2e43eb3f74c7ca910c807c0ab7512-0-8eaaa4f0572c5dd248c88019f50f2602"
+          ]
         },
         {
           "url": "https://www.cztv.com/liveTV/1",
@@ -20,9 +23,39 @@
           "hits": []
         }
       ],
-      "streams": []
+      "streams": [
+        {
+          "site": "中国蓝TV（浙江）",
+          "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798759176-fcd2e43eb3f74c7ca910c807c0ab7512-0-5d177a397f34cd3c0809d907d5ccece5",
+          "referer": "https://www.cztv.com/",
+          "ok": false,
+          "info": "请求失败 ReadTimeout"
+        },
+        {
+          "site": "中国蓝TV（浙江）",
+          "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798759195-fcd2e43eb3f74c7ca910c807c0ab7512-0-8eaaa4f0572c5dd248c88019f50f2602",
+          "referer": "https://www.cztv.com/",
+          "ok": false,
+          "info": "请求失败 ReadTimeout"
+        }
+      ]
     }
   ],
   "verified": [],
-  "candidates": []
+  "candidates": [
+    {
+      "site": "中国蓝TV（浙江）",
+      "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798759176-fcd2e43eb3f74c7ca910c807c0ab7512-0-5d177a397f34cd3c0809d907d5ccece5",
+      "referer": "https://www.cztv.com/",
+      "ok": false,
+      "info": "请求失败 ReadTimeout"
+    },
+    {
+      "site": "中国蓝TV（浙江）",
+      "url": "https://zwebl03.cztv.com/live/channel01720Pnew.m3u8?auth_key=1798759195-fcd2e43eb3f74c7ca910c807c0ab7512-0-8eaaa4f0572c5dd248c88019f50f2602",
+      "referer": "https://www.cztv.com/",
+      "ok": false,
+      "info": "请求失败 ReadTimeout"
+    }
+  ]
 }
